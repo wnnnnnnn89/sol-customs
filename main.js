@@ -3,6 +3,7 @@ const translations = {
     ko: {
         nav_about: "소개",
         nav_services: "서비스",
+        nav_records: "실적",
         nav_location: "오시는 길",
         nav_contact: "문의",
         nav_blog: "블로그",
@@ -27,6 +28,36 @@ const translations = {
         service2_desc: "전문적인 검토를 통해 과다 납부된 세액을 환급받아 기업의 이익을 보호합니다.",
         service3_title: "FTA 컨설팅",
         service3_desc: "원산지 증명 및 FTA 협정 활용 전략을 통해 글로벌 경쟁력을 확보해 드립니다.",
+        service4_title: "중고차 수출통관",
+        service4_desc: "말소·수출신고부터 컨테이너 적입(쇼링)까지, 중고차 수출 전 과정을 신속하게 처리합니다.",
+        service5_title: "수입요건·검역",
+        service5_desc: "KC 안전확인신고, 식품·동식물 검역 등 품목별 수입요건을 사전에 확인하고 대응해 드립니다.",
+        service6_title: "HS 품목분류",
+        service6_desc: "정확한 HS 코드 분류로 적정 세율과 수입요건을 확인하고, 추징·통관 지연 리스크를 줄입니다.",
+        other_title: "기타 서비스",
+        other1_title: "관세조사·사후심사 대응",
+        other1_desc: "관세조사 및 사후심사 시 자료 준비부터 소명까지 전문 관세사가 함께 대응합니다.",
+        other2_title: "AEO 인증 컨설팅",
+        other2_desc: "수출입 안전관리 우수업체(AEO) 공인 취득과 유지를 위한 체계 구축을 지원합니다.",
+        other3_title: "이사물품 통관",
+        other3_desc: "해외 이주·귀국 시 이사물품의 면세 요건 검토부터 통관까지 간편하게 도와드립니다.",
+        records_tag: "Track Record",
+        records_title: "숫자로 증명하는 솔 관세사무소",
+        records_stat1: "2025년 수출신고 대행금액",
+        records_stat2: "전년 대비 수출신고 대행금액 증가",
+        records_stat3: "전년 대비 신고건수 증가",
+        records_stat4: "2년 누적 수출신고 대행금액",
+        records_chart_title: "월별 수출신고 대행금액 (백만 달러)",
+        records_table_toggle: "표로 보기",
+        records_note: "* 2024–2025년 솔 관세사무소 수출신고 대행 실적(신고금액) 기준",
+        history_tag: "Import Requirements",
+        history_title: "수입요건, 직접 신청하고 끝까지 책임집니다",
+        history_desc: "식약처 수입식품 신고부터 전기·전파 인증 요건확인, 식물검역까지 유니패스(UNI-PASS)를 통해 직접 신청하고 통관 완료까지 관리합니다.",
+        history_agency1: "식품의약품안전처 · 수입식품 신고",
+        history_agency2: "국립전파연구원 · 방송통신기자재 적합성평가 확인",
+        history_agency3: "한국기계전기전자시험연구원 · 전기용품 요건확인",
+        history_agency4: "농림축산검역본부 · 식물검역",
+        history_zoom: "클릭하여 크게 보기",
         location_tag: "Location",
         location_title: "찾아오시는 길",
         location_address: "인천 연수구 인천타워대로 301, B동 6층 608호 (송도 센텀하이브)",
@@ -55,6 +86,7 @@ const translations = {
     en: {
         nav_about: "About",
         nav_services: "Services",
+        nav_records: "Records",
         nav_location: "Location",
         nav_contact: "Contact",
         nav_blog: "Blog",
@@ -79,6 +111,36 @@ const translations = {
         service2_desc: "We protect corporate profits by refunding overpaid taxes through professional reviews.",
         service3_title: "FTA Consulting",
         service3_desc: "We help you secure global competitiveness through certificates of origin and FTA agreement strategies.",
+        service4_title: "Used Car Export Clearance",
+        service4_desc: "From deregistration and export declaration to container loading (shoring), we handle every step of used car exports quickly.",
+        service5_title: "Import Requirements & Quarantine",
+        service5_desc: "We check and handle product-specific import requirements in advance, including KC safety confirmation and food/plant/animal quarantine.",
+        service6_title: "HS Classification",
+        service6_desc: "Accurate HS code classification confirms the right duty rate and import requirements, reducing the risk of penalties and clearance delays.",
+        other_title: "Other Services",
+        other1_title: "Customs Audit Support",
+        other1_desc: "Our licensed customs broker supports you through customs audits and post-clearance reviews, from document preparation to explanations.",
+        other2_title: "AEO Certification Consulting",
+        other2_desc: "We help you build the systems needed to obtain and maintain Authorized Economic Operator (AEO) status.",
+        other3_title: "Household Goods Clearance",
+        other3_desc: "When moving to or returning to Korea, we review duty-free eligibility and clear your household goods with ease.",
+        records_tag: "Track Record",
+        records_title: "Sol Customs in Numbers",
+        records_stat1: "Export declarations handled in 2025 (value)",
+        records_stat2: "Growth in export declarations handled (value) vs. 2024",
+        records_stat3: "Growth in declarations vs. 2024",
+        records_stat4: "Export declarations handled over 2 years (value)",
+        records_chart_title: "Monthly Export Declarations Handled (USD millions)",
+        records_table_toggle: "View as table",
+        records_note: "* Based on the declared value of export declarations filed by Sol Customs, 2024–2025",
+        history_tag: "Import Requirements",
+        history_title: "We File Import Requirements Ourselves, Start to Finish",
+        history_desc: "From MFDS food import reports to electrical/radio certification checks and plant quarantine, we file directly through UNI-PASS and manage each case until clearance.",
+        history_agency1: "MFDS · Imported food report",
+        history_agency2: "National Radio Research Agency · Conformity assessment",
+        history_agency3: "KTC · Electrical appliance requirement check",
+        history_agency4: "Animal and Plant Quarantine Agency · Plant quarantine",
+        history_zoom: "Click to enlarge",
         location_tag: "Location",
         location_title: "How to Find Us",
         location_address: "Room 608, 6F, Building B, 301 Incheontower-daero, Yeonsu-gu, Incheon (Songdo Centum Hive)",
@@ -144,6 +206,98 @@ document.querySelectorAll('.lang-btn').forEach(btn => {
 // Initialize Language
 const savedLang = localStorage.getItem('preferred-lang') || 'ko';
 setLanguage(savedLang);
+
+// Export Records Chart
+const exportData = {
+    2024: [2477603, 3573521, 3326623, 3854608, 3884617, 5201258, 6581969, 7682237, 5704610, 7108221, 4885100, 3781506],
+    2025: [5203012, 9218092, 5821627, 7910611, 9253645, 5988982, 8341950, 5829170, 10376460, 11267822, 11512809, 3929129]
+};
+
+const toMillions = v => `$${(v / 1e6).toFixed(2)}M`;
+const growthRate = (prev, cur) => {
+    const rate = (cur / prev - 1) * 100;
+    return `${rate >= 0 ? '+' : ''}${rate.toFixed(1)}%`;
+};
+
+function renderExportChart() {
+    const chart = document.getElementById('export-chart');
+    const table = document.getElementById('export-table');
+    if (!chart || !table) return;
+
+    const max = 12e6;
+    const ticks = [0, 3, 6, 9, 12];
+
+    const grid = ticks.map(t =>
+        `<div class="grid-line" style="bottom:${t * 1e6 / max * 100}%"><span>${t}</span></div>`
+    ).join('');
+
+    const groups = exportData[2024].map((v24, i) => {
+        const v25 = exportData[2025][i];
+        const month = String(i + 1).padStart(2, '0');
+        return `<div class="bar-group">
+            <div class="bars">
+                <div class="bar y2024" style="height:${v24 / max * 100}%" data-tip="2024.${month} · ${toMillions(v24)}"></div>
+                <div class="bar y2025" style="height:${v25 / max * 100}%" data-tip="2025.${month} · ${toMillions(v25)} (${growthRate(v24, v25)})"></div>
+            </div>
+            <span class="bar-label">${i + 1}</span>
+        </div>`;
+    }).join('');
+
+    chart.innerHTML = `<div class="plot">${grid}<div class="bar-groups">${groups}</div></div><div class="chart-tooltip"></div>`;
+
+    const tooltip = chart.querySelector('.chart-tooltip');
+    chart.querySelectorAll('.bar').forEach(bar => {
+        bar.addEventListener('mouseenter', () => {
+            tooltip.textContent = bar.dataset.tip;
+            const barRect = bar.getBoundingClientRect();
+            const chartRect = chart.getBoundingClientRect();
+            tooltip.style.left = `${barRect.left - chartRect.left + barRect.width / 2}px`;
+            tooltip.style.top = `${barRect.top - chartRect.top}px`;
+            tooltip.classList.add('show');
+        });
+        bar.addEventListener('mouseleave', () => tooltip.classList.remove('show'));
+    });
+
+    const rows = exportData[2024].map((v24, i) => {
+        const v25 = exportData[2025][i];
+        return `<tr><td>${i + 1}</td><td>${toMillions(v24)}</td><td>${toMillions(v25)}</td><td>${growthRate(v24, v25)}</td></tr>`;
+    }).join('');
+    const sum = arr => arr.reduce((a, b) => a + b, 0);
+    const total24 = sum(exportData[2024]);
+    const total25 = sum(exportData[2025]);
+    table.innerHTML = `<thead><tr><th>월</th><th>2024</th><th>2025</th><th>증감율</th></tr></thead>
+        <tbody>${rows}<tr class="total"><td>계</td><td>${toMillions(total24)}</td><td>${toMillions(total25)}</td><td>${growthRate(total24, total25)}</td></tr></tbody>`;
+}
+
+renderExportChart();
+
+// Count-up Animation for Stat Tiles
+function countUp(el) {
+    const target = parseFloat(el.dataset.count);
+    const isDecimal = el.dataset.format === 'dec';
+    const duration = 1500;
+    const start = performance.now();
+
+    function step(now) {
+        const progress = Math.min((now - start) / duration, 1);
+        const eased = 1 - Math.pow(1 - progress, 3);
+        const value = target * eased;
+        el.textContent = isDecimal ? value.toFixed(1) : Math.round(value).toLocaleString();
+        if (progress < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+}
+
+const statObserver = new IntersectionObserver((entries, obs) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.querySelectorAll('.stat-value').forEach(countUp);
+            obs.unobserve(entry.target);
+        }
+    });
+}, { threshold: 0.3 });
+
+document.querySelectorAll('.stat-tiles').forEach(el => statObserver.observe(el));
 
 // Smooth Scrolling
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
