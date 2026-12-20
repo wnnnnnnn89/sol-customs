@@ -1,0 +1,9 @@
+{
+  "name": "sol-customs",
+  "image": "mcr.microsoft.com/devcontainers/universal:6",
+  "postCreateCommand": "command -v claude >/dev/null || curl -fsSL https://claude.ai/install.sh | bash",
+  "forwardPorts": [8000],
+  "portsAttributes": {
+    "8000": { "label": "사이트 미리보기" }
+  }
+}
